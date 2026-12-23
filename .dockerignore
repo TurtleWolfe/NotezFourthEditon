@@ -1,0 +1,5 @@
+.git
+node_modules
+*.sqlite3
+notez-fs-data
+notes.level
